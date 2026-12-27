@@ -26,10 +26,10 @@ const PENGATURAN = {
   labelNilaiKedua: 'Jiwa terdampak',
   satuan: 'wilayah',
   pusatPeta: [-6.92, 107.6],   // [lintang, bujur]
-  zoomAwal: 8,
+  zoomAwal: 9,
   zoomSaatDipilih: 10,
   radiusTerkecil: 4,    // piksel, untuk nilai 1
-  radiusTerbesar: 26,   // piksel, untuk nilai terbesar pada data
+  radiusTerbesar: 20,   // piksel, untuk nilai terbesar pada data
   // Warna tiap kategori. Kategori yang tidak terdaftar memakai warnaLain.
   warnaKategori: {
     'Kabupaten': '#d95f02',
@@ -180,6 +180,7 @@ function gambarPeta(fitur) {
     penanda.bindPopup(
       '<strong>' + amankan(p[PENGATURAN.kolomNama]) + '</strong><br>' +
       'Jenis wilayah: ' + amankan(p[PENGATURAN.kolomKategori]) + '<br>' +
+      'Tahun data: ' + amankan(p.tahun) + '<br>' +
       PENGATURAN.labelNilai + ': ' + tulisAngka(nilai) + '<br>' +
       PENGATURAN.labelNilaiKedua + ': ' + tulisAngka(p[PENGATURAN.kolomNilaiKedua])
     );
